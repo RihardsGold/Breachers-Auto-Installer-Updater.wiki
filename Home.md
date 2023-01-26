@@ -5,4 +5,10 @@
 2. Standalone | [Installing from PC]() / [Installing from Android]()
 3. [Using Spectator tool](https://github.com/RihardsGold/Breachers-Auto-Installer-Updater/wiki/Spectator-tool)
 
+## Common problems & troubleshoots
 
+1.
+2.
+3.
+4.
+5.
