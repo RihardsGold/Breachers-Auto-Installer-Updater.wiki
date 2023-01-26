@@ -1,1 +1,1 @@
-# 
+# PCVR right now is only supported on Windows 10+ devices.
