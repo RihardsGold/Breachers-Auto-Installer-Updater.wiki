@@ -8,9 +8,10 @@
 ## Common problems & troubleshoots
 ### Updating the game
 Quest: 
-1. Uninstall the game from your headset.2
+1. Uninstall the game from your headset.
 2. Re-install the same way as you did the first time.
 
+### Troubleshoots
 1.
 2.
 3.
