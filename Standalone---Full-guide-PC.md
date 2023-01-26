@@ -73,6 +73,8 @@ Make sure you are using Quest 2/ Pro. Restart your headset up to 4 times. If tha
 2. Windows 10/11 PC
 3. [Script](https://github.com/RihardsGold/Breachers-Auto-Installer-Updater/archive/refs/heads/main.zip)
 
+Script can be seen [here](https://github.com/RihardsGold/Breachers-Auto-Installer-Updater), if you are skeptical of it and want to read the code yourself.
+
 Run `Install.bat` and follow the code instructions.
 
 If after the script is done, you still get black screen - restart your headset one more time.
