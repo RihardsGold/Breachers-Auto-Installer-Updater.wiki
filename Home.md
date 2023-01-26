@@ -9,7 +9,7 @@
 ### Updating the game
 Quest: 
 1. Uninstall the game from your headset.
-2. Re-install the same way as you did the [first time](https://github.com/RihardsGold/Breachers-Auto-Installer-Updater/wiki/Installing-from-Android).
+2. Re-install the same way as you did [the first time](https://github.com/RihardsGold/Breachers-Auto-Installer-Updater/wiki/Installing-from-Android).
 
 ### Troubleshoots
 1.
