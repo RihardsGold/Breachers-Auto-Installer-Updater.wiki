@@ -13,7 +13,7 @@ Quest:
 
 PCVR & Spectator tool:  
 1. Delete the game files from your headset.
-2. Re-download the game.
+2. [Re-download](https://github.com/RihardsGold/Breachers-Auto-Installer-Updater/wiki/PCVR#installation--playing) the game.
 ### Troubleshoots
 1.
 2.
