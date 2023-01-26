@@ -4,7 +4,8 @@ Requirements:
 2. ADB drivers
 3. SideQuest
 4. Any type of PC ([Chromebooks follow the android tutorial](https://github.com/RihardsGold/Breachers-Auto-Installer-Updater/wiki/Installing-from-Android))
-5. Usb `type c to type c` or `type a to type c cable`
+5. Breachers game files
+6. USB `type c to type c` or `type a to type c cable`
 <img src="https://user-images.githubusercontent.com/96265862/214909847-a1477340-9d21-426f-9a26-7baf571e1d0f.png" width="250" height="250">  
 or  
 <img src="https://user-images.githubusercontent.com/96265862/214909973-f36aa498-7754-4b94-bff4-f443b27b672f.png" width="250" height="250">  
@@ -40,5 +41,27 @@ Don't forget to check the `I understand` box and press `Submit`.
 `DOWNLOAD THE ADVANCED INSTALLER`  
 ![image](https://user-images.githubusercontent.com/96265862/214923440-31f3b4e9-3f8c-4763-9589-b81288fe9357.png)  
 
+## Downloading Breachers Files
+1. Go to [Breachers releases](https://github.com/TriangleFactory/Breachers/releases)
+2. Download `Breachers_Quest2_AlphaX.X.X.zip`
+3. Unzip the game files.  
+![image](https://user-images.githubusercontent.com/96265862/214943698-d071066b-75f9-49a4-8b35-47158d26a1ac.png)  
+![image](https://user-images.githubusercontent.com/96265862/214944408-928138c4-0385-4bb7-9a71-89dc9677641f.png)
 
-# My python & batch script that will do it for you.
+
+## Installing Breachers
+
+1. Open SideQuest
+2. Connect your headset with USB `type c to type c` or `type a to type c cable`.
+3. Put on your headset and Allow USB debugging.  \
+4. Install Breachers just as it is shown in the gif below.
+![image](https://user-images.githubusercontent.com/96265862/214941581-cd9e87d1-cf1a-4a37-8302-1adec0e030dd.png)  
+Make sure the indicator is green and recognizes your headset.
+<img src="https://user-images.githubusercontent.com/96265862/214941537-08d6474b-4613-4482-9314-261747e1d93e.png" width="700" height="500">  
+<img src="https://user-images.githubusercontent.com/96265862/214944517-1e84a89b-3d8c-4927-9f63-5b3518133b7c.gif" width="700" height="450")
+
+## Done!
+
+### Problems a few users encounter
+1. Black screen & Crash on startup.
+Make sure you are using Quest 2/ Pro. Restart your headset up to 4 times. If that still doesn't work. Go to [Common Problems and troubleshoots]()
