@@ -11,6 +11,9 @@ Quest:
 1. Uninstall the game from your headset.
 2. Re-install the same way as you did [the first time](https://github.com/RihardsGold/Breachers-Auto-Installer-Updater/wiki/Installing-from-Android).
 
+PC:  
+1. Delete the game files from your headset.
+2. Re-download the game.
 ### Troubleshoots
 1.
 2.
