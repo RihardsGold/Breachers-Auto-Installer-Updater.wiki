@@ -20,7 +20,7 @@ To bring up this menu. `Right click` on the zip file for Windows 10 and `Shift +
 After unzipping you should have these files:  
 ![image](https://user-images.githubusercontent.com/96265862/214898483-dfad88b3-8d8e-435b-98d8-6b7999648cb2.png)  
 ## Playing the game
-
+### !!!DO NOT RUN Breachers.exe file!!!
 ### For Oculus users
 1. Put on your headset.
 2. Run `Start_Oculus.bat`
