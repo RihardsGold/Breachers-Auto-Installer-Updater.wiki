@@ -1,15 +1,29 @@
 # Most common installation method
 Requirements:  
-1. SideQuest
+1. Developer mode 
 2. Adb drivers
-3. Developer mode 
+3. SideQuest
 4. Any type of PC ([Chromebooks follow the android tutorial](https://github.com/RihardsGold/Breachers-Auto-Installer-Updater/wiki/Installing-from-Android))
 5. Usb `type c to type c` or `type a to type c cable`
 <img src="https://user-images.githubusercontent.com/96265862/214909847-a1477340-9d21-426f-9a26-7baf571e1d0f.png" width="250" height="250">  
 or  
 <img src="https://user-images.githubusercontent.com/96265862/214909973-f36aa498-7754-4b94-bff4-f443b27b672f.png" width="250" height="250">  
 
-## Developer mode
+## Enabling Developer mode
+### 1. Go to [Oculus Developer Portal](https://developer.oculus.com/manage/organizations/create/)
+### 2. Create an organization. (Can be any name)
+![image](https://user-images.githubusercontent.com/96265862/214916788-af55ec6b-abb5-41d8-b897-e28c29816202.png)
+Don't forget to check the `I understand` box and press `Submit`.
+![image](https://user-images.githubusercontent.com/96265862/214917487-0b83a7c9-4311-4ea4-ad6a-9755abf2b656.png)
+### 3. Make sure your headset is on and open Meta Quest app on your phone.
+1. Turn on Bluetooth on your phone and connect to your headset.
+2. Open Headset settings.
+3. Developer mode.
+4. Enable Developer mode.  
+![image](https://user-images.githubusercontent.com/96265862/214920012-e6d4d4b8-71dc-4607-9ffc-f3476d4430df.png)  
+![image](https://user-images.githubusercontent.com/96265862/214920393-2f52160e-dd49-485b-acba-f71a4bfe5c35.png)  
+![image](https://user-images.githubusercontent.com/96265862/214920465-c40b779a-5f8d-4448-9cf7-43a95be747e2.png)  
+![image](https://user-images.githubusercontent.com/96265862/214920567-c5e3a4de-1722-47e6-a15f-eb60e3f8995a.png)  
 
 
 
