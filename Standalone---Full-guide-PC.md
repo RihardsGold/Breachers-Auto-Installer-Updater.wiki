@@ -64,4 +64,4 @@ Make sure the indicator is green and recognizes your headset.
 
 ### Problems a few users encounter
 1. Black screen & Crash on startup.
-Make sure you are using Quest 2/ Pro. Restart your headset up to 4 times. If that still doesn't work. Go to [Common Problems and troubleshoots]()
+Make sure you are using Quest 2/ Pro. Restart your headset up to 4 times. If that still doesn't work. Go to [Common Problems and troubleshoots](https://github.com/RihardsGold/Breachers-Auto-Installer-Updater/wiki/Common-problems-&-troubleshoots)
