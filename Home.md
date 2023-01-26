@@ -22,3 +22,4 @@ PCVR & Spectator tool:
 5.
 ### What this wiki guide doesn't cover
 1. Troubleshooting Virtual Desktop problems
+2. PCVR ingame stuttering (If I figure out the cause, I'll add the fix)
