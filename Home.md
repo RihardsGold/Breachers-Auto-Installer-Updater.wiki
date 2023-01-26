@@ -6,9 +6,15 @@
 3. [Using Spectator tool](https://github.com/RihardsGold/Breachers-Auto-Installer-Updater/wiki/Spectator-tool)
 
 ## Common problems & troubleshoots
-# Updating the game
+### Updating the game
+Quest: 
+1. Uninstall the game from your headset.2
+2. Re-install the same way as you did the first time.
+
 1.
 2.
 3.
 4.
 5.
+### What this wiki guide doesn't cover
+1. Troubleshooting Virtual Desktop problems
