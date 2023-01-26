@@ -37,7 +37,7 @@ Don't forget to check the `I understand` box and press `Submit`.
 1. Download [SideQuest](https://sidequestvr.com/setup-howto)  
 2. Run and Install the `SideQuest-Setup-X.X.X-x64-win.exe` file.  
 ![image](https://user-images.githubusercontent.com/96265862/214923260-259462ec-8cd2-488b-b5fd-79271bd481dc.png)  
-`DOWNLOAD THE ADVANCED INSTALLER`
+`DOWNLOAD THE ADVANCED INSTALLER`  
 ![image](https://user-images.githubusercontent.com/96265862/214923440-31f3b4e9-3f8c-4763-9589-b81288fe9357.png)  
 
 
