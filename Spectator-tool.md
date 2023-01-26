@@ -8,7 +8,7 @@
 ## Installation & Playing
 ### Installation
 
-To play the game, first you have to download the game files.  
+To use the spectator tool, first you have to download the game files.  
 To do that, you'll head to [Releases page](https://github.com/TriangleFactory/Breachers/releases) and download the `Breachers_SteamVR_Windows_AlphaX.X.X.zip` file.
 ![image](https://user-images.githubusercontent.com/96265862/214896754-e6b63a70-eb81-44db-9741-da073545f4b6.png)
 
@@ -22,3 +22,6 @@ After unzipping you should have these files:
 ### !!!DO NOT RUN Breachers.exe!!!
 
 Run `Start_Spectator.bat` file.
+
+Tip:
+Press `i` ingame to see controls. 
