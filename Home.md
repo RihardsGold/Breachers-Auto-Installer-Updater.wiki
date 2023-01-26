@@ -6,7 +6,7 @@
 3. [Using Spectator tool](https://github.com/RihardsGold/Breachers-Auto-Installer-Updater/wiki/Spectator-tool)
 
 ## Common problems & troubleshoots
-
+# Updating the game
 1.
 2.
 3.
