@@ -13,4 +13,4 @@ or
 
 
 
-# My easier version
+# My python & batch script that will do it for you.
