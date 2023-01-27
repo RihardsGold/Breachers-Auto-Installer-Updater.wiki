@@ -18,4 +18,4 @@ Open file manager and check if under `Android/obb/com.TriangleFactory.Breachers`
 1. Make sure your headset is connected to SideQuest.
 2. Open ADB terminal.
 3. Type `adb uninstall com.TriangleFactory.Breachers` and press run.
-4. Repeat the install steps once again.
+4. Repeat the [install steps](https://github.com/RihardsGold/Breachers-Auto-Installer-Updater/wiki/PCVR#installation) once again.
