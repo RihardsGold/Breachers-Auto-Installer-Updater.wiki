@@ -56,7 +56,8 @@ Don't forget to check the `I understand` box and press `Submit`.
 1. Open SideQuest
 2. Connect your headset with USB `type c to type c` or `type a to type c cable`.
 3. Put on your headset and Allow USB debugging.  \
-4. Install Breachers just as it is shown in the gif below.
+4. Install Breachers just as it is shown in the gif below. 
+* If you run into the problem `need 1 more byte` go to [here](https://github.com/RihardsGold/Breachers-Auto-Installer-Updater/wiki/Common-problems-&-troubleshoots#obb-transfer----task-failed-need-1-more-byte)  
 ![image](https://user-images.githubusercontent.com/96265862/214941581-cd9e87d1-cf1a-4a37-8302-1adec0e030dd.png)  
 Make sure the indicator is green and recognizes your headset.
 <img src="https://user-images.githubusercontent.com/96265862/214941537-08d6474b-4613-4482-9314-261747e1d93e.png" width="700" height="500">  
@@ -69,14 +70,14 @@ Make sure the indicator is green and recognizes your headset.
 Make sure you are using Quest 2/ Pro. Restart your headset up to 4 times. If that still doesn't work. Go to [Common Problems and troubleshoots](https://github.com/RihardsGold/Breachers-Auto-Installer-Updater/wiki/Common-problems-&-troubleshoots)
 
 
-#My method (Python script that I wrote)
+# My method (Python script that I wrote)
 ## Requirements
 1. Python (Download from [MS store](https://apps.microsoft.com/store/detail/python-311/9NRWMJP3717K) or [internet](https://www.python.org/downloads/))
 2. Windows 10/11 PC
 3. [Script](https://github.com/RihardsGold/Breachers-Auto-Installer-Updater/archive/refs/heads/main.zip)
-
+4. Developer account. [Setting up the developer account](https://github.com/RihardsGold/Breachers-Auto-Installer-Updater/wiki/Standalone---Full-guide-PC/_edit#enabling-developer-mode)
 Script can be seen [here](https://github.com/RihardsGold/Breachers-Auto-Installer-Updater), if you are skeptical of it and want to read the code yourself.
 
-Run `Install.bat` and follow the code instructions.
+Run `Install.bat` and follow the instructions that are given by the code..
 
 If after the script is done, you still get black screen - restart your headset one more time.
