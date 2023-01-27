@@ -21,3 +21,4 @@ PCVR & Spectator tool:
 ### What this wiki guide doesn't cover
 1. Troubleshooting Virtual Desktop problems
 2. PCVR ingame stuttering (If I figure out the cause, I'll add the fix)
+3. `Attachment of code signature supplement failed: 1` ADB error on a Mac
