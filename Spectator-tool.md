@@ -1,5 +1,5 @@
 # PCVR right now is only supported on Windows 10/11 devices.
-
+`PCVR is a tool designed for flatscreen. VR mode is not supported.`
 ## Requirements
 1. PCVR Breachers files
 2. A PC good enough to run PCVR
