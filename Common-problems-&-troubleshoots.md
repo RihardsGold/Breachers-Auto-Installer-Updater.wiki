@@ -9,13 +9,21 @@ Open file manager and check if under `Android/obb/com.TriangleFactory.Breachers`
 
 ### If the file is not present
 
-1. 
-2.
-3.
+1. Go to `Android/obb/` and create a folder named `com.TriangleFactory.Breachers`
+2. Paste the largest file `(main.TriangleFactory.Breachers....obb)`
+3. Restart your headset and try to launch the game again.
 
 # Can't see the game under `Unknown sources`
 ### If you did the install with SideQuest
 1. Make sure your headset is connected to SideQuest.
 2. Open ADB terminal.
 3. Type `adb uninstall com.TriangleFactory.Breachers` and press run.
-4. Repeat the [install steps](https://github.com/RihardsGold/Breachers-Auto-Installer-Updater/wiki/PCVR#installation) once again.
+4. Repeat the [install steps](https://github.com/RihardsGold/Breachers-Auto-Installer-Updater/wiki/PCVR#installation) once again.  
+![image](https://user-images.githubusercontent.com/96265862/215075277-78fe11e9-7c89-4447-a293-d7e9f086ee6d.png)
+
+
+# Obb transfer -  Task failed “need 1 more byte”
+1. Connect your headset to the PC using a `type-c to type-a` or `type-c to type-c` cable aka charger cable.
+2. Open SideQuest and press on the wifi logo. Make sure your headset and pc is on the same network.
+3. Switch your headset to wifi debugging and try again.  
+![image](https://user-images.githubusercontent.com/96265862/215076023-199b165a-fa2e-4842-a869-dbad22888686.png)  
