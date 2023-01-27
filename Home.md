@@ -6,6 +6,8 @@
 3. [Spectator tool](https://github.com/RihardsGold/Breachers-Auto-Installer-Updater/wiki/Spectator-tool)
 
 ## Common problems & troubleshoots
+### I want to install with an iPhone.
+Thanks to Apple restrictions on iOS, you can't use ADB on iPhones. In our case, iPhones are not viable.
 ### Updating the game
 Quest: 
 1. Uninstall the game from your headset.
