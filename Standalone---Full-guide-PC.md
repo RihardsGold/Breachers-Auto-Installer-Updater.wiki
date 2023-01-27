@@ -70,7 +70,7 @@ Make sure the indicator is green and recognizes your headset.
 Make sure you are using Quest 2/ Pro. Restart your headset up to 4 times. If that still doesn't work. Go to [Common Problems and troubleshoots](https://github.com/RihardsGold/Breachers-Auto-Installer-Updater/wiki/Common-problems-&-troubleshoots)
 
 
-# My method (Python script that I wrote)
+# My method (Python & batch script that I wrote)
 ## Requirements
 1. Python (Download from [MS store](https://apps.microsoft.com/store/detail/python-311/9NRWMJP3717K) or [internet](https://www.python.org/downloads/))
 2. Windows 10/11 PC
