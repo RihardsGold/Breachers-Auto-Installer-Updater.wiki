@@ -1,3 +1,4 @@
+# !!!Only for Quest 2/Pro!!!
 # Most common installation method
 Requirements:  
 1. Developer mode 
