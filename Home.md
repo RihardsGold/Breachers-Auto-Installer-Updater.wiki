@@ -17,7 +17,7 @@ PCVR & Spectator tool:
 1. Delete the game files from your headset.
 2. [Re-download](https://github.com/RihardsGold/Breachers-Auto-Installer-Updater/wiki/PCVR#installation--playing) the game.
 ### Troubleshoots
-[Common problems & troubleshoots]()
+[Common problems & troubleshoots](https://github.com/RihardsGold/Breachers-Auto-Installer-Updater/wiki/Common-problems-&-troubleshoots)
 ### What this wiki guide doesn't cover
 1. Troubleshooting Virtual Desktop problems
 2. PCVR ingame stuttering (If I figure out the cause, I'll add the fix)
