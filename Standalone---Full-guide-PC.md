@@ -1,4 +1,5 @@
 # !!!Only for Quest 2/Pro!!!
+Any other headset will need to use [PCVR](https://github.com/RihardsGold/Breachers-Auto-Installer-Updater/wiki/PCVR) to play the game.
 # Most common installation method
 Requirements:  
 1. Developer mode 
