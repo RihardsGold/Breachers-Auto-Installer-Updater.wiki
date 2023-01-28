@@ -75,7 +75,7 @@ Make sure you are using Quest 2/ Pro. Restart your headset up to 4 times. If tha
 1. Python (Download from [MS store](https://apps.microsoft.com/store/detail/python-311/9NRWMJP3717K) or [internet](https://www.python.org/downloads/))
 2. Windows 10/11 PC
 3. [Script](https://github.com/RihardsGold/Breachers-Auto-Installer-Updater/archive/refs/heads/main.zip)
-4. Developer account. [Setting up the developer account](https://github.com/RihardsGold/Breachers-Auto-Installer-Updater/wiki/Standalone---Full-guide-PC/_edit#enabling-developer-mode)
+4. Developer account. [Setting up the developer account](https://github.com/RihardsGold/Breachers-Auto-Installer-Updater/wiki/Standalone---Full-guide-PC/_edit#enabling-developer-mode)  
 Script can be seen [here](https://github.com/RihardsGold/Breachers-Auto-Installer-Updater), if you are skeptical of it and want to read the code yourself.
 
 Run `Install.bat` and follow the instructions that are given by the code..
