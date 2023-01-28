@@ -39,3 +39,6 @@ If you have multiple accounts on your headset, check if the game is there. If th
 5. Enjoy the game.  
 ![image](https://user-images.githubusercontent.com/96265862/215286921-9780e666-335b-44e3-aac3-d4af96645358.png)  
 ![image](https://user-images.githubusercontent.com/96265862/215286866-708f3fc4-1a49-4a9e-90dd-05a16684db92.png)  
+
+# SteamVR Bindings
+## [HERE](https://github.com/TriangleFactory/Breachers/wiki/SteamVR-Bindings)
