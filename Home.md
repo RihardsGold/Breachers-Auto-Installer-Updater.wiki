@@ -1,4 +1,6 @@
-# Welcome to the Swiss army knife of Breachers installation Wiki! (W.I.P)  <img src="https://user-images.githubusercontent.com/96265862/215183639-2c016570-82f7-495b-98ad-641ce055b34e.png" width="400" height="400">  
+# Welcome to the Swiss army knife of Breachers installation Wiki! (W.I.P)  
+<img src="https://user-images.githubusercontent.com/96265862/215183639-2c016570-82f7-495b-98ad-641ce055b34e.png" width="400" height="400">    
+
 ## There are 3 ways of using & playing Breachers:
 1. [PCVR](https://github.com/RihardsGold/Breachers-Auto-Installer-Updater/wiki/PCVR)
 2. Standalone | [Installing from PC](https://github.com/RihardsGold/Breachers-Auto-Installer-Updater/wiki/Standalone---Full-guide-PC) / [Installing from Android](https://github.com/RihardsGold/Breachers-Auto-Installer-Updater/wiki/Installing-from-Android)
