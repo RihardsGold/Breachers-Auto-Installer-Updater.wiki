@@ -27,3 +27,12 @@ Open file manager and check if under `Android/obb/com.TriangleFactory.Breachers`
 2. Open SideQuest and press on the wifi logo. Make sure your headset and pc is on the same network.
 3. Switch your headset to wifi debugging and try again.  
 ![image](https://user-images.githubusercontent.com/96265862/215076023-199b165a-fa2e-4842-a869-dbad22888686.png)  
+
+# Using with Virtual Desktop
+1. Add `Breachers.exe` to Steam library.
+2. Open Shortcut settings on the game you just added in Steam and enable `Include in VR Library`
+3. Open `Start_SteamVR.bat` file properties and copy the path in Security tab.
+4. Change Target to the path you just copied.
+5. Enjoy the game.  
+![image](https://user-images.githubusercontent.com/96265862/215286921-9780e666-335b-44e3-aac3-d4af96645358.png)  
+![image](https://user-images.githubusercontent.com/96265862/215286866-708f3fc4-1a49-4a9e-90dd-05a16684db92.png)  
