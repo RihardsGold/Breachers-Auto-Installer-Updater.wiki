@@ -29,3 +29,5 @@ After unzipping you should have these files:
 1. Put on your headset.
 2. Run SteamVR.
 3. Run `Start_OpenVR.bat`
+
+If you are using Virtual Desktop with this, you may be interested into [this](https://github.com/RihardsGold/Breachers-Auto-Installer-Updater/wiki/Common-problems-&-troubleshoots#using-with-virtual-desktop)
