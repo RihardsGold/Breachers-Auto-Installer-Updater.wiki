@@ -14,6 +14,9 @@ Open file manager and check if under `Android/obb/com.TriangleFactory.Breachers`
 3. Restart your headset and try to launch the game again.
 
 # Can't see the game under `Unknown sources`
+This can be caused by 2 things. Something went haywire or you have multiple accounts on your headset.
+If you have multiple accounts on your headset, check if the game is there. If there is not then `↓`
+
 ### If you did the install with SideQuest
 1. Make sure your headset is connected to SideQuest.
 2. Open ADB terminal.
