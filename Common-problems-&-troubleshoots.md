@@ -31,6 +31,18 @@ If you have multiple accounts on your headset, check if the game is there. If th
 3. Switch your headset to wifi debugging and try again.  
 ![image](https://user-images.githubusercontent.com/96265862/215076023-199b165a-fa2e-4842-a869-dbad22888686.png)  
 
+# Fix Breachers stuttering with SteamVR.
+1. Open SteamVR developer settings.
+2. Enable Direct Display Mode.
+3. Restart SteamVR.
+4. Enjoy the game.  
+  
+![image (3)](https://user-images.githubusercontent.com/96265862/215352711-b4aa8cc3-eb8a-45d3-850f-d96a3d4beef2.png)  
+
+
+![image](https://user-images.githubusercontent.com/96265862/215352507-b62baec8-9525-4457-9012-e23fce31f1ac.png)  
+
+
 # Using with Virtual Desktop
 1. Add `Breachers.exe` to Steam library.
 2. Open Shortcut settings on the game you just added in Steam and enable `Include in VR Library`
