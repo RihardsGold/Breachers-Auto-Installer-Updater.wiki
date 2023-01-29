@@ -28,7 +28,7 @@ After unzipping you should have these files:
 ### For SteamVR users
 1. Put on your headset.
 2. Run SteamVR.
-3. Do [these steps](https://github.com/RihardsGold/Breachers-Auto-Installer-Updater/wiki/Common-problems-&-troubleshoots#fix-breachers-stuttering-with-steamvr) beforehand.
+3. Do [these steps](https://github.com/RihardsGold/Breachers-Auto-Installer-Updater/wiki/Common-problems-&-troubleshoots#fix-breachers-stuttering-with-steamvr).
 3. Run `Start_OpenVR.bat`
 
 If you are using Virtual Desktop with this, you may be interested in [THIS](https://github.com/RihardsGold/Breachers-Auto-Installer-Updater/wiki/Common-problems-&-troubleshoots#using-with-virtual-desktop)
