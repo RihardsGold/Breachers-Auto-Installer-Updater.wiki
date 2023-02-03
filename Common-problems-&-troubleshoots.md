@@ -30,6 +30,9 @@ If you have multiple accounts on your headset, check if the game is there. If th
 2. Open SideQuest and press on the wifi logo. Make sure your headset and pc is on the same network.
 3. Switch your headset to wifi debugging and try again.  
 ![image](https://user-images.githubusercontent.com/96265862/215076023-199b165a-fa2e-4842-a869-dbad22888686.png)  
+# Breachers PCVR Framerate is in single digits.
+The only cause I've seen so far is Partitioning GPU for GPU-P.
+(In my knowledge) the only fix right now is to re-install windows or GPU drivers (Unconfirmed).
 
 # Fix Breachers stuttering with SteamVR.
 1. Open SteamVR developer settings.
